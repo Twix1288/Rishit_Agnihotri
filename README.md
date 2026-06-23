@@ -35,3 +35,7 @@ I build security infrastructure for AI agent pipelines and contribute to systems
 ## Certifications
 
 * PCEP™ Certified Python Programmer · AWS CloudQuest: Cloud Practitioner · Cisco CSPP
+
+## Links
+* LinkedIn: https://www.linkedin.com/in/rishit-agnihotri-b3096b152/
+* Portolio: https://personal-portfolio-rfws.onrender.com/
