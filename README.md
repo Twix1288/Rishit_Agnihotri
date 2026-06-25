@@ -24,14 +24,7 @@ I build security infrastructure for AI agent pipelines and contribute to systems
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Twix1288&show_icons=true&theme=tokyonight&hide_border=true" alt="Twix1288's GitHub stats" height="192px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Twix1288&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="192px" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Twix1288&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Twix1288&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ## 🚀 Projects
